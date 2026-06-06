@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic E-Commerce</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Happy Store</h1>
+        <div class="cart-info">Cart: <span id="cart-count">0</span> items | Total: $<span id="cart-total">0.00</span></div>
+    </header>
+
+    <main class="container">
+        <aside class="sidebar">
+            <h3>Filters</h3>
+            
+            <h4>Categories</h4>
+            <ul id="category-filter">
+                <li><a href="#" data-category="all" class="active">All</a></li>
+                <li><a href="#" data-category="electronics">Electronics</a></li>
+                <li><a href="#" data-category="clothing">Clothing</a></li>
+                <li><a href="#" data-category="accessories">Accessories</a></li>
+            </ul>
+
+            <h4>Max Price: $<span id="price-display">1500</span></h4>
+            <input type="range" id="price-filter" min="0" max="500" value="500">
+        </aside>
+
+        <section class="products-section">
+            <div id="product-grid" class="grid">
+                </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
